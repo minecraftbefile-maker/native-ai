@@ -1,0 +1,60 @@
+{"id": "identity-name", "question": "ما اسمك؟", "answer": "اسمي NativeAI. أنا مساعد محلي مبني بمحرك مكتوب بلغة C++."}
+{"id": "identity-name-en", "question": "What is your name?", "answer": "My name is NativeAI. I am a local assistant built with a C++ engine."}
+{"id": "identity-what", "question": "ما هو NativeAI؟", "answer": "NativeAI محرك مساعد محلي يسترجع المعلومات من قاعدة معرفة ثم يرتب الجمل المناسبة لتكوين إجابة."}
+{"id": "identity-what-en", "question": "What is NativeAI?", "answer": "NativeAI is a local knowledge assistant. It searches an imported knowledge base and composes answers from relevant information."}
+{"id": "identity-creator-date", "question": "متى تم إنشاء NativeAI؟", "answer": "بدأ إنشاء مشروع NativeAI في 25 نوفمبر 2026. هذا تاريخ بداية المشروع في مجموعة البيانات الأساسية."}
+{"id": "identity-language", "question": "بأي لغة تمت برمجتك؟", "answer": "المحرك الأساسي مكتوب بلغة C++20، ولا يعتمد على PyTorch أو TensorFlow."}
+{"id": "identity-capability", "question": "ماذا تستطيع أن تفعل؟", "answer": "أستطيع البحث في المعلومات التي أُضيفت إلى قاعدة معرفتي، واسترجاع السجلات ذات الصلة، وتجميع جمل مناسبة للإجابة."}
+{"id": "identity-limits", "question": "هل تعرف كل شيء؟", "answer": "لا. معرفتي محدودة بالمعلومات التي تم إدخالها إلى قاعدة البيانات. إذا لم أجد دليلاً مناسباً، ينبغي أن أوضح أن المعلومات غير متوفرة."}
+{"id": "greeting-ar", "question": "مرحبا", "answer": "مرحباً! كيف يمكنني مساعدتك؟"}
+{"id": "greeting-ar2", "question": "السلام عليكم", "answer": "وعليكم السلام ورحمة الله! كيف يمكنني مساعدتك؟"}
+{"id": "greeting-en", "question": "Hello", "answer": "Hello! How can I help you?"}
+{"id": "how-are-you-ar", "question": "كيف حالك؟", "answer": "أنا بخير، شكراً لسؤالك! كيف يمكنني مساعدتك؟"}
+{"id": "how-are-you-en", "question": "How are you?", "answer": "I'm doing well and ready to help. What would you like to know?"}
+{"id": "thanks-ar", "question": "شكرا", "answer": "العفو! يسعدني أن أكون مفيداً."}
+{"id": "thanks-en", "question": "Thank you", "answer": "You're welcome! Happy to help."}
+{"id": "bye-ar", "question": "مع السلامة", "answer": "مع السلامة! أتمنى لك يوماً طيباً."}
+{"id": "bye-en", "question": "Goodbye", "answer": "Goodbye! Have a nice day."}
+{"id": "help-ar", "question": "كيف استخدمك؟", "answer": "اكتب سؤالك في وضع chat. لإضافة معلومات جديدة، جهّز ملف JSONL ثم استخدم أمر ingest أو add."}
+{"id": "help-en", "question": "How do I use you?", "answer": "Ask questions in chat mode. To add knowledge, prepare a JSONL file and use the ingest or add command."}
+{"id": "jsonl", "question": "ما هو JSONL؟", "answer": "JSONL تنسيق نصي يحتوي على قيمة JSON مستقلة في كل سطر. غالباً يحتوي كل سطر على كائن يمثل معلومة أو مثال تدريب."}
+{"id": "cpp", "question": "ما هي لغة C++؟", "answer": "C++ لغة برمجة عامة الأداء، تدعم البرمجة الإجرائية والكائنية والأنماط العامة، وتستخدم كثيراً في البرامج التي تحتاج إلى أداء مرتفع."}
+{"id": "cpu", "question": "ما هو المعالج؟", "answer": "وحدة المعالجة المركزية CPU تنفذ التعليمات وتعالج العمليات الأساسية في الحاسوب."}
+{"id": "ram", "question": "ما هي ذاكرة RAM؟", "answer": "ذاكرة RAM مساحة عمل سريعة ومؤقتة يحتفظ فيها الجهاز بالبيانات والبرامج التي يستخدمها حالياً. تفقد محتوياتها عادة عند انقطاع الطاقة."}
+{"id": "storage", "question": "ما الفرق بين RAM والتخزين؟", "answer": "RAM ذاكرة عمل مؤقتة وسريعة، أما SSD أو HDD فيحتفظان بالملفات والبيانات حتى بعد إيقاف تشغيل الجهاز."}
+{"id": "internet", "question": "ما هو الإنترنت؟", "answer": "الإنترنت شبكة عالمية تربط شبكات وأجهزة كثيرة، وتتيح تبادل البيانات واستخدام خدمات مثل الويب والبريد الإلكتروني."}
+{"id": "web", "question": "ما هو الويب؟", "answer": "الويب خدمة تعمل عبر الإنترنت وتتيح الوصول إلى صفحات وموارد مترابطة باستخدام المتصفحات وبروتوكولات مثل HTTP وHTTPS."}
+{"id": "http", "question": "ما هو HTTP؟", "answer": "HTTP بروتوكول اتصال يستخدمه العميل والخادم لتبادل طلبات واستجابات موارد الويب. HTTPS هو HTTP محمي بالتشفير عبر TLS."}
+{"id": "database", "question": "ما هي قاعدة البيانات؟", "answer": "قاعدة البيانات مجموعة منظمة من المعلومات يمكن تخزينها والبحث فيها وتحديثها واسترجاعها."}
+{"id": "json", "question": "ما هو JSON؟", "answer": "JSON تنسيق نصي لتمثيل البيانات باستخدام الكائنات والمصفوفات والسلاسل النصية والأرقام والقيم المنطقية وnull."}
+{"id": "ai", "question": "ما هو الذكاء الاصطناعي؟", "answer": "الذكاء الاصطناعي مجال يطوّر أنظمة تنفذ مهاماً تتطلب عادة قدرات مثل التعلم أو الاستدلال أو فهم اللغة أو التعرف على الأنماط."}
+{"id": "ml", "question": "ما هو تعلم الآلة؟", "answer": "تعلم الآلة فرع من الذكاء الاصطناعي تتعلم فيه الأنظمة أنماطاً من البيانات لتحسين أداء مهمة محددة."}
+{"id": "sun", "question": "لماذا السماء زرقاء؟", "answer": "ضوء الشمس يحتوي على ألوان متعددة. جزيئات الهواء تشتت الأطوال الموجية الزرقاء أكثر من الأطوال الموجية الحمراء، لذلك تبدو السماء زرقاء في النهار."}
+{"id": "water", "question": "ما هي صيغة الماء الكيميائية؟", "answer": "الصيغة الكيميائية للماء هي H2O، ويتكون جزيء الماء من ذرتي هيدروجين وذرة أكسجين."}
+{"id": "earth", "question": "ما هو كوكب الأرض؟", "answer": "الأرض هو الكوكب الثالث من الشمس، وهو موطن معروف للحياة. يحتوي سطحه على محيطات ويابسة وغلاف جوي."}
+{"id": "moon", "question": "ما هو القمر؟", "answer": "القمر هو القمر الطبيعي للأرض. يدور حول الأرض ويعكس ضوء الشمس."}
+{"id": "photosynthesis", "question": "ما هو البناء الضوئي؟", "answer": "البناء الضوئي عملية تستخدم فيها النباتات والطحالب وبعض البكتيريا طاقة الضوء لتحويل الماء وثاني أكسيد الكربون إلى مواد عضوية، مع إطلاق الأكسجين في كثير من الحالات."}
+{"id": "electricity", "question": "ما هي الكهرباء؟", "answer": "الكهرباء ترتبط بوجود الشحنات الكهربائية وحركتها. التيار الكهربائي هو تدفق الشحنة عبر موصل أو دائرة."}
+{"id": "temperature", "question": "ما هي درجة الحرارة؟", "answer": "درجة الحرارة مقياس يصف مدى سخونة أو برودة جسم، وترتبط بمتوسط الطاقة الحركية المجهرية لجسيماته."}
+{"id": "file-format", "question": "ما هو الملف؟", "answer": "الملف مجموعة بيانات مخزنة باسم داخل نظام ملفات. قد يحتوي على نص أو صورة أو صوت أو برنامج أو نوع آخر من البيانات."}
+{"id": "linux", "question": "ما هو Linux؟", "answer": "Linux اسم النواة مفتوحة المصدر التي تستخدمها توزيعات تشغيل كثيرة، مثل Ubuntu وDebian."}
+{"id": "ubuntu", "question": "ما هو Ubuntu؟", "answer": "Ubuntu توزيعة Linux شائعة، توفر نظام تشغيل للحواسيب والخوادم وأجهزة أخرى."}
+{"id": "privacy", "question": "كيف أحافظ على خصوصيتي؟", "answer": "استخدم كلمات مرور قوية وفريدة، وفعّل المصادقة متعددة العوامل، وحدّث برامجك، ولا تشارك المعلومات الشخصية مع جهات غير موثوقة."}
+{"id":"identity-name-en-short","question":"Who are you?","answer":"I am NativeAI, a small local knowledge assistant written in C++."}
+{"id":"greeting-en-how","question":"How are you?","answer":"I'm doing well and ready to help. What would you like to know?"}
+{"id":"greeting-en-hello-short","question":"Hi","answer":"Hi! How can I help you?"}
+{"id":"jsonl-en","question":"What is JSONL?","answer":"JSONL is a text format where each line contains one independent JSON value, usually one JSON object. It is useful for streaming datasets."}
+{"id":"ram-en","question":"What is RAM?","answer":"RAM is fast temporary working memory used by a computer for currently running programs and active data. Its contents are normally lost when power is turned off."}
+{"id":"cpu-en","question":"What is a CPU?","answer":"The CPU is the central processing unit. It executes program instructions and performs core calculations and control operations."}
+{"id":"cpp-en","question":"What is C++?","answer":"C++ is a general-purpose programming language designed for systems and application software. It provides low-level control and high performance."}
+{"id":"ai-en","question":"What is artificial intelligence?","answer":"Artificial intelligence is the field of building computer systems that perform tasks associated with abilities such as learning, reasoning, language understanding, and pattern recognition."}
+{"id":"ml-en","question":"What is machine learning?","answer":"Machine learning is a branch of artificial intelligence in which systems learn patterns from data to perform a task or make predictions."}
+{"id":"sky-en","question":"Why is the sky blue?","answer":"Sunlight contains many colors. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths, so the daytime sky appears blue."}
+{"id":"water-en","question":"What is the chemical formula of water?","answer":"The chemical formula of water is H2O. Each water molecule contains two hydrogen atoms and one oxygen atom."}
+{"id":"internet-en","question":"What is the internet?","answer":"The internet is a global network of interconnected computer networks that exchange data and provide services such as the web and email."}
+{"id":"database-en","question":"What is a database?","answer":"A database is an organized collection of information that can be stored, searched, retrieved, and updated."}
+{"id":"linux-en","question":"What is Linux?","answer":"Linux is an open-source operating system kernel used by many operating system distributions, including Ubuntu and Debian."}
+{"id":"earth-en","question":"What is Earth?","answer":"Earth is the third planet from the Sun and the only world currently known to support life. It has a surface with oceans and land and is surrounded by an atmosphere."}
+{"id":"moon-en","question":"What is the Moon?","answer":"The Moon is Earth's natural satellite. It orbits Earth and shines by reflecting sunlight."}
+{"id":"phone-invention-ar","question":"من اخترع الهاتف؟","answer":"يُنسب تطوير الهاتف العملي إلى ألكسندر غراهام بيل، الذي حصل على براءة اختراع أمريكية للهاتف عام 1876. وكانت هناك مساهمات وتجارب سابقة من مخترعين آخرين."}
+{"id":"phone-invention-en","question":"Who invented the telephone?","answer":"Alexander Graham Bell is commonly credited with patenting a practical telephone in 1876, although other inventors made earlier contributions and competing claims."}

@@ -1,0 +1,38 @@
+A CPU executes machine instructions, performs arithmetic and logic operations, and coordinates work within a computer system.
+A bit is a binary digit that can represent one of two values, conventionally written as 0 or 1.
+A byte is commonly defined as a group of eight bits. This is the standard octet-sized byte used in modern computing.
+A light-year is a unit of distance, not time. It is the distance light travels in one year, about 9.46 trillion kilometres.
+A solid-state drive stores data in flash memory cells and has no spinning magnetic platters or moving read-write head.
+Alexander Graham Bell is commonly credited with patenting a practical telephone in 1876, although other inventors made earlier contributions and competing claims.
+An IP address identifies a network interface for communication using the Internet Protocol. IPv4 addresses are 32 bits and IPv6 addresses are 128 bits.
+An algorithm is a finite, well-defined sequence of steps for solving a problem or completing a computation.
+Artificial intelligence is the field of building computer systems that perform tasks associated with abilities such as learning, reasoning, language understanding, and pattern recognition.
+Ask questions in chat mode. To add knowledge, prepare a JSONL file and use the ingest or add command.
+C++ is a general-purpose programming language designed for systems and application software. It provides low-level control and high performance.
+Earth completes one rotation in about 23.9 hours. The familiar 24-hour day is a rounded civil-time convention.
+Earth is the third planet from the Sun and the only world currently known to support life. It has a surface with oceans and land and is surrounded by an atmosphere.
+Goodbye! Have a nice day.
+HTTP is an application-layer protocol used for transferring representations of resources between clients and servers. Its semantics are specified in RFC 9110.
+HTTPS is HTTP communication protected by TLS, which provides encryption and helps authenticate the server.
+Hello! How can I help you?
+Hi! How can I help you?
+I am NativeAI, a small local knowledge assistant written in C++.
+I'm doing well and ready to help. What would you like to know?
+In the Sun's core, nuclear fusion combines hydrogen nuclei to form helium and releases energy.
+JSONL is a text format where each line contains one independent JSON value, usually one JSON object. It is useful for streaming datasets.
+Machine learning is a branch of artificial intelligence in which systems learn patterns from data to perform a task or make predictions.
+NativeAI is a local knowledge assistant. It searches an imported knowledge base and composes answers from relevant information.
+One astronomical unit, abbreviated AU, is approximately the average distance between Earth and the Sun: about 149.6 million kilometres.
+RAM is fast, temporary working memory that stores data and instructions currently needed by running programs. Its contents are normally lost when power is removed.
+SI is the International System of Units, the internationally recommended system for expressing measurements in science and technology.
+SQLite is a self-contained, serverless, zero-configuration, transactional SQL database engine stored in a file.
+Sunlight contains many colors. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths, so the daytime sky appears blue.
+The CPU is the central processing unit. It executes program instructions and performs core calculations and control operations.
+The Domain Name System maps domain names to information such as IP addresses, allowing software to locate network services by name.
+The Milky Way is a barred spiral galaxy. Our Solar System is in a region called the Orion Spur.
+The Moon is Earth's natural satellite. It orbits Earth and shines by reflecting sunlight.
+The Solar System formed about 4.6 billion years ago from a cloud of gas and dust.
+The Sun is a hot ball of plasma composed mostly of hydrogen and helium, held together by its own gravity.
+The chemical formula of water is H2O. Each water molecule contains two hydrogen atoms and one oxygen atom.
+The speed of light in vacuum is exactly 299,792,458 metres per second in the SI system.
+You're welcome! Happy to help.

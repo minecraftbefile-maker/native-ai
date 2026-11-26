@@ -1,0 +1,68 @@
+User: What is a database?
+Assistant: A database is an organized collection of information that can be stored, searched, retrieved, and updated.
+
+User: What is your name?
+Assistant: My name is NativeAI. I am a local assistant built with a C++ engine.
+
+User: What is the internet?
+Assistant: The internet is a global network of interconnected computer networks that exchange data and provide services such as the web and email.
+
+User: What is Linux?
+Assistant: Linux is an open-source operating system kernel used by many operating system distributions, including Ubuntu and Debian.
+
+User: What is RAM?
+Assistant: RAM is fast temporary working memory used by a computer for currently running programs and active data. Its contents are normally lost when power is turned off.
+
+User: What is the C++ standard library?
+Assistant: The C++ standard library provides reusable facilities such as containers, algorithms, strings, input and output, concurrency utilities and memory management tools.
+
+User: How long is an Earth year?
+Assistant: Earth takes about 365.25 days to orbit the Sun. Calendar systems account for the extra quarter day with leap years.
+
+User: Which is the largest planet in the Solar System?
+Assistant: Jupiter is the largest planet in the Solar System. It is a gas giant with a deep atmosphere and no solid surface like Earth's.
+
+User: Why does the Moon have phases?
+Assistant: The Moon's phases occur because we see different portions of its sunlit half as it orbits Earth. The phases are not caused by Earth's shadow except during a lunar eclipse.
+
+User: What is Python?
+Assistant: Python is a high-level, general-purpose programming language. Its design emphasizes readability and a clear syntax.
+
+User: Name the seven SI base units.
+Assistant: The seven SI base units are the metre, kilogram, second, ampere, kelvin, mole and candela.
+
+User: How many planets are in the Solar System?
+Assistant: The Solar System has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+
+User: What is TCP?
+Assistant: TCP is a transport protocol that provides a reliable, ordered byte stream between applications communicating over an IP network.
+
+User: What is gravity?
+Assistant: Gravity is the attractive interaction associated with mass and energy. In Newtonian mechanics it is modelled as a force between masses; general relativity describes it through spacetime curvature.
+
+User: What is photosynthesis?
+Assistant: Photosynthesis is the process by which plants, algae and some bacteria use light energy to convert carbon dioxide and water into energy-rich chemical compounds, releasing oxygen in oxygenic photosynthesis.
+
+User: What is the water cycle?
+Assistant: The water cycle describes the continuous movement of water through evaporation, condensation, precipitation, infiltration and flow across Earth's surface.
+
+User: What is plate tectonics?
+Assistant: Plate tectonics is the scientific theory that Earth's outer shell is divided into moving plates. Their interactions help explain earthquakes, volcanoes and mountain building.
+
+User: Why does the Moon have phases?
+Assistant: The Moon's phases occur because we see different portions of its sunlit half as it orbits Earth. The phases are not caused by Earth's shadow except during a lunar eclipse.
+
+User: Why is Mars called the Red Planet?
+Assistant: Mars looks reddish because iron minerals in its soil oxidize, or rust, and the resulting dust gives the surface its familiar colour.
+
+User: Which is the largest planet in the Solar System?
+Assistant: Jupiter is the largest planet in the Solar System. It is a gas giant with a deep atmosphere and no solid surface like Earth's.
+
+User: What is special about Neptune's orbit?
+Assistant: Neptune is the eighth planet from the Sun and takes about 165 Earth years to complete one orbit around it.
+
+User: How much of Earth's surface is covered by ocean?
+Assistant: About 71 percent of Earth's surface is covered by the ocean, which strongly influences weather and climate.
+
+User: What is the difference between weather and climate?
+Assistant: Weather describes short-term atmospheric conditions at a place and time. Climate describes statistical patterns of weather over longer periods, commonly decades.

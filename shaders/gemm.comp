@@ -1,0 +1,13 @@
+#version 450
+layout(local_size_x=16, local_size_y=16, local_size_z=1) in;
+layout(set=0,binding=0,std430) readonly buffer ABuffer { float a[]; };
+layout(set=0,binding=1,std430) readonly buffer BBuffer { float b[]; };
+layout(set=0,binding=2,std430) writeonly buffer CBuffer { float c[]; };
+layout(push_constant) uniform Dims { uint m; uint n; uint k; } dims;
+void main(){
+ uint col=gl_GlobalInvocationID.x, row=gl_GlobalInvocationID.y;
+ if(row>=dims.m || col>=dims.n)return;
+ float sum=0.0;
+ for(uint x=0;x<dims.k;++x) sum=fma(a[row*dims.k+x],b[x*dims.n+col],sum);
+ c[row*dims.n+col]=sum;
+}

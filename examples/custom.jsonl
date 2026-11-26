@@ -1,0 +1,2 @@
+{"id":"my-fact-1","question":"What is my project?","answer":"My project is a small C++ application."}
+{"id":"my-fact-2","text":"The application runs locally and reads JSONL knowledge records."}

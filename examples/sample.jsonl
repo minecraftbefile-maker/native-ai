@@ -1,0 +1,4 @@
+{"id":"science-1","question":"Why is the sky blue?","answer":"Sunlight contains many colors. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths. This scattering makes the daytime sky appear blue."}
+{"id":"computers-1","text":"A computer may overheat when dust blocks airflow through its cooling system. High processor workload can also increase temperature. Keeping vents clear helps cooling."}
+{"id":"arabic-1","question":"لماذا السماء زرقاء؟","answer":"يتكون ضوء الشمس من ألوان متعددة. جزيئات الغلاف الجوي تشتت الضوء الأزرق أكثر من الأحمر. لذلك تبدو السماء زرقاء أثناء النهار."}
+{"id":"jsonl-1","content":"JSONL is a text format where each line contains one independent JSON value, commonly one JSON object. It is useful for streaming datasets."}

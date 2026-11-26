@@ -1,0 +1,290 @@
+User: What is artificial intelligence?
+Assistant: Artificial intelligence is the field of building computer systems that perform tasks associated with abilities such as learning, reasoning, language understanding, and pattern recognition.
+
+User: Goodbye
+Assistant: Goodbye! Have a nice day.
+
+User: What is C++?
+Assistant: C++ is a general-purpose programming language designed for systems and application software. It provides low-level control and high performance.
+
+User: What is a CPU?
+Assistant: The CPU is the central processing unit. It executes program instructions and performs core calculations and control operations.
+
+User: What is Earth?
+Assistant: Earth is the third planet from the Sun and the only world currently known to support life. It has a surface with oceans and land and is surrounded by an atmosphere.
+
+User: Hello
+Assistant: Hello! How can I help you?
+
+User: Hi
+Assistant: Hi! How can I help you?
+
+User: How are you?
+Assistant: I'm doing well and ready to help. What would you like to know?
+
+User: How do I use you?
+Assistant: Ask questions in chat mode. To add knowledge, prepare a JSONL file and use the ingest or add command.
+
+User: How are you?
+Assistant: I'm doing well and ready to help. What would you like to know?
+
+User: Who are you?
+Assistant: I am NativeAI, a small local knowledge assistant written in C++.
+
+User: What is NativeAI?
+Assistant: NativeAI is a local knowledge assistant. It searches an imported knowledge base and composes answers from relevant information.
+
+User: What is JSONL?
+Assistant: JSONL is a text format where each line contains one independent JSON value, usually one JSON object. It is useful for streaming datasets.
+
+User: What is machine learning?
+Assistant: Machine learning is a branch of artificial intelligence in which systems learn patterns from data to perform a task or make predictions.
+
+User: What is the Moon?
+Assistant: The Moon is Earth's natural satellite. It orbits Earth and shines by reflecting sunlight.
+
+User: Who invented the telephone?
+Assistant: Alexander Graham Bell is commonly credited with patenting a practical telephone in 1876, although other inventors made earlier contributions and competing claims.
+
+User: Why is the sky blue?
+Assistant: Sunlight contains many colors. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths, so the daytime sky appears blue.
+
+User: Thank you
+Assistant: You're welcome! Happy to help.
+
+User: What is the chemical formula of water?
+Assistant: The chemical formula of water is H2O. Each water molecule contains two hydrogen atoms and one oxygen atom.
+
+User: What is an algorithm?
+Assistant: An algorithm is a finite, well-defined sequence of steps for solving a problem or completing a computation.
+
+User: What is a bit?
+Assistant: A bit is a binary digit that can represent one of two values, conventionally written as 0 or 1.
+
+User: How many bits are in a byte?
+Assistant: A byte is commonly defined as a group of eight bits. This is the standard octet-sized byte used in modern computing.
+
+User: What is the difference between weather and climate?
+Assistant: Weather describes short-term atmospheric conditions at a place and time. Climate describes statistical patterns of weather over longer periods, commonly decades.
+
+User: What does a CPU do?
+Assistant: A CPU executes machine instructions, performs arithmetic and logic operations, and coordinates work within a computer system.
+
+User: What does DNS do?
+Assistant: The Domain Name System maps domain names to information such as IP addresses, allowing software to locate network services by name.
+
+User: How long is an Earth day?
+Assistant: Earth completes one rotation in about 23.9 hours. The familiar 24-hour day is a rounded civil-time convention.
+
+User: What is one astronomical unit?
+Assistant: One astronomical unit, abbreviated AU, is approximately the average distance between Earth and the Sun: about 149.6 million kilometres.
+
+User: What is gravity?
+Assistant: Gravity is the attractive interaction associated with mass and energy. In Newtonian mechanics it is modelled as a force between masses; general relativity describes it through spacetime curvature.
+
+User: What is HTTP?
+Assistant: HTTP is an application-layer protocol used for transferring representations of resources between clients and servers. Its semantics are specified in RFC 9110.
+
+User: What is HTTPS?
+Assistant: HTTPS is HTTP communication protected by TLS, which provides encryption and helps authenticate the server.
+
+User: What is an IP address?
+Assistant: An IP address identifies a network interface for communication using the Internet Protocol. IPv4 addresses are 32 bits and IPv6 addresses are 128 bits.
+
+User: What is the speed of light in vacuum?
+Assistant: The speed of light in vacuum is exactly 299,792,458 metres per second in the SI system.
+
+User: What is a light-year?
+Assistant: A light-year is a unit of distance, not time. It is the distance light travels in one year, about 9.46 trillion kilometres.
+
+User: Why is Mars called the Red Planet?
+Assistant: Mars looks reddish because iron minerals in its soil oxidize, or rust, and the resulting dust gives the surface its familiar colour.
+
+User: What kind of galaxy is the Milky Way?
+Assistant: The Milky Way is a barred spiral galaxy. Our Solar System is in a region called the Orion Spur.
+
+User: What is special about Neptune's orbit?
+Assistant: Neptune is the eighth planet from the Sun and takes about 165 Earth years to complete one orbit around it.
+
+User: How much of Earth's surface is covered by ocean?
+Assistant: About 71 percent of Earth's surface is covered by the ocean, which strongly influences weather and climate.
+
+User: What is photosynthesis?
+Assistant: Photosynthesis is the process by which plants, algae and some bacteria use light energy to convert carbon dioxide and water into energy-rich chemical compounds, releasing oxygen in oxygenic photosynthesis.
+
+User: What is plate tectonics?
+Assistant: Plate tectonics is the scientific theory that Earth's outer shell is divided into moving plates. Their interactions help explain earthquakes, volcanoes and mountain building.
+
+User: What is RAM used for?
+Assistant: RAM is fast, temporary working memory that stores data and instructions currently needed by running programs. Its contents are normally lost when power is removed.
+
+User: What does SI mean in science?
+Assistant: SI is the International System of Units, the internationally recommended system for expressing measurements in science and technology.
+
+User: How old is the Solar System?
+Assistant: The Solar System formed about 4.6 billion years ago from a cloud of gas and dust.
+
+User: What is SQLite?
+Assistant: SQLite is a self-contained, serverless, zero-configuration, transactional SQL database engine stored in a file.
+
+User: How does an SSD store data?
+Assistant: A solid-state drive stores data in flash memory cells and has no spinning magnetic platters or moving read-write head.
+
+User: What is the Sun mostly made of?
+Assistant: The Sun is a hot ball of plasma composed mostly of hydrogen and helium, held together by its own gravity.
+
+User: How does the Sun produce energy?
+Assistant: In the Sun's core, nuclear fusion combines hydrogen nuclei to form helium and releases energy.
+
+User: What is the water cycle?
+Assistant: The water cycle describes the continuous movement of water through evaporation, condensation, precipitation, infiltration and flow across Earth's surface.
+
+User: What is your name?
+Assistant: My name is NativeAI. I am a local assistant built with a C++ engine.
+
+User: What is NativeAI?
+Assistant: NativeAI is a local knowledge assistant. It searches an imported knowledge base and composes answers from relevant information.
+
+User: Hello
+Assistant: Hello! How can I help you?
+
+User: How are you?
+Assistant: I'm doing well and ready to help. What would you like to know?
+
+User: Thank you
+Assistant: You're welcome! Happy to help.
+
+User: Goodbye
+Assistant: Goodbye! Have a nice day.
+
+User: How do I use you?
+Assistant: Ask questions in chat mode. To add knowledge, prepare a JSONL file and use the ingest or add command.
+
+User: Who are you?
+Assistant: I am NativeAI, a small local knowledge assistant written in C++.
+
+User: How are you?
+Assistant: I'm doing well and ready to help. What would you like to know?
+
+User: Hi
+Assistant: Hi! How can I help you?
+
+User: What is JSONL?
+Assistant: JSONL is a text format where each line contains one independent JSON value, usually one JSON object. It is useful for streaming datasets.
+
+User: What is RAM?
+Assistant: RAM is fast temporary working memory used by a computer for currently running programs and active data. Its contents are normally lost when power is turned off.
+
+User: What is a CPU?
+Assistant: The CPU is the central processing unit. It executes program instructions and performs core calculations and control operations.
+
+User: What is C++?
+Assistant: C++ is a general-purpose programming language designed for systems and application software. It provides low-level control and high performance.
+
+User: What is artificial intelligence?
+Assistant: Artificial intelligence is the field of building computer systems that perform tasks associated with abilities such as learning, reasoning, language understanding, and pattern recognition.
+
+User: What is machine learning?
+Assistant: Machine learning is a branch of artificial intelligence in which systems learn patterns from data to perform a task or make predictions.
+
+User: Why is the sky blue?
+Assistant: Sunlight contains many colors. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths, so the daytime sky appears blue.
+
+User: What is the chemical formula of water?
+Assistant: The chemical formula of water is H2O. Each water molecule contains two hydrogen atoms and one oxygen atom.
+
+User: What is the internet?
+Assistant: The internet is a global network of interconnected computer networks that exchange data and provide services such as the web and email.
+
+User: What is a database?
+Assistant: A database is an organized collection of information that can be stored, searched, retrieved, and updated.
+
+User: What is Linux?
+Assistant: Linux is an open-source operating system kernel used by many operating system distributions, including Ubuntu and Debian.
+
+User: What is Earth?
+Assistant: Earth is the third planet from the Sun and the only world currently known to support life. It has a surface with oceans and land and is surrounded by an atmosphere.
+
+User: What is the Moon?
+Assistant: The Moon is Earth's natural satellite. It orbits Earth and shines by reflecting sunlight.
+
+User: Who invented the telephone?
+Assistant: Alexander Graham Bell is commonly credited with patenting a practical telephone in 1876, although other inventors made earlier contributions and competing claims.
+
+User: How many planets are in the Solar System?
+Assistant: The Solar System has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+
+User: How old is the Solar System?
+Assistant: The Solar System formed about 4.6 billion years ago from a cloud of gas and dust.
+
+User: What kind of galaxy is the Milky Way?
+Assistant: The Milky Way is a barred spiral galaxy. Our Solar System is in a region called the Orion Spur.
+
+User: How long is an Earth day?
+Assistant: Earth completes one rotation in about 23.9 hours. The familiar 24-hour day is a rounded civil-time convention.
+
+User: How long is an Earth year?
+Assistant: Earth takes about 365.25 days to orbit the Sun. Calendar systems account for the extra quarter day with leap years.
+
+User: What is one astronomical unit?
+Assistant: One astronomical unit, abbreviated AU, is approximately the average distance between Earth and the Sun: about 149.6 million kilometres.
+
+User: What is the Sun mostly made of?
+Assistant: The Sun is a hot ball of plasma composed mostly of hydrogen and helium, held together by its own gravity.
+
+User: How does the Sun produce energy?
+Assistant: In the Sun's core, nuclear fusion combines hydrogen nuclei to form helium and releases energy.
+
+User: What is a light-year?
+Assistant: A light-year is a unit of distance, not time. It is the distance light travels in one year, about 9.46 trillion kilometres.
+
+User: What is the speed of light in vacuum?
+Assistant: The speed of light in vacuum is exactly 299,792,458 metres per second in the SI system.
+
+User: What does SI mean in science?
+Assistant: SI is the International System of Units, the internationally recommended system for expressing measurements in science and technology.
+
+User: Name the seven SI base units.
+Assistant: The seven SI base units are the metre, kilogram, second, ampere, kelvin, mole and candela.
+
+User: What is HTTP?
+Assistant: HTTP is an application-layer protocol used for transferring representations of resources between clients and servers. Its semantics are specified in RFC 9110.
+
+User: What is HTTPS?
+Assistant: HTTPS is HTTP communication protected by TLS, which provides encryption and helps authenticate the server.
+
+User: What does DNS do?
+Assistant: The Domain Name System maps domain names to information such as IP addresses, allowing software to locate network services by name.
+
+User: What is TCP?
+Assistant: TCP is a transport protocol that provides a reliable, ordered byte stream between applications communicating over an IP network.
+
+User: What is an IP address?
+Assistant: An IP address identifies a network interface for communication using the Internet Protocol. IPv4 addresses are 32 bits and IPv6 addresses are 128 bits.
+
+User: What is SQLite?
+Assistant: SQLite is a self-contained, serverless, zero-configuration, transactional SQL database engine stored in a file.
+
+User: What is Python?
+Assistant: Python is a high-level, general-purpose programming language. Its design emphasizes readability and a clear syntax.
+
+User: What is the C++ standard library?
+Assistant: The C++ standard library provides reusable facilities such as containers, algorithms, strings, input and output, concurrency utilities and memory management tools.
+
+User: What is a bit?
+Assistant: A bit is a binary digit that can represent one of two values, conventionally written as 0 or 1.
+
+User: How many bits are in a byte?
+Assistant: A byte is commonly defined as a group of eight bits. This is the standard octet-sized byte used in modern computing.
+
+User: What does a CPU do?
+Assistant: A CPU executes machine instructions, performs arithmetic and logic operations, and coordinates work within a computer system.
+
+User: What is RAM used for?
+Assistant: RAM is fast, temporary working memory that stores data and instructions currently needed by running programs. Its contents are normally lost when power is removed.
+
+User: How does an SSD store data?
+Assistant: A solid-state drive stores data in flash memory cells and has no spinning magnetic platters or moving read-write head.
+
+User: What is an algorithm?
+Assistant: An algorithm is a finite, well-defined sequence of steps for solving a problem or completing a computation.

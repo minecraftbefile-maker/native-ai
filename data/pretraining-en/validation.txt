@@ -1,0 +1,21 @@
+A database is an organized collection of information that can be stored, searched, retrieved, and updated.
+About 71 percent of Earth's surface is covered by the ocean, which strongly influences weather and climate.
+Earth takes about 365.25 days to orbit the Sun. Calendar systems account for the extra quarter day with leap years.
+Gravity is the attractive interaction associated with mass and energy. In Newtonian mechanics it is modelled as a force between masses; general relativity describes it through spacetime curvature.
+Jupiter is the largest planet in the Solar System. It is a gas giant with a deep atmosphere and no solid surface like Earth's.
+Linux is an open-source operating system kernel used by many operating system distributions, including Ubuntu and Debian.
+Mars looks reddish because iron minerals in its soil oxidize, or rust, and the resulting dust gives the surface its familiar colour.
+My name is NativeAI. I am a local assistant built with a C++ engine.
+Neptune is the eighth planet from the Sun and takes about 165 Earth years to complete one orbit around it.
+Photosynthesis is the process by which plants, algae and some bacteria use light energy to convert carbon dioxide and water into energy-rich chemical compounds, releasing oxygen in oxygenic photosynthesis.
+Plate tectonics is the scientific theory that Earth's outer shell is divided into moving plates. Their interactions help explain earthquakes, volcanoes and mountain building.
+Python is a high-level, general-purpose programming language. Its design emphasizes readability and a clear syntax.
+RAM is fast temporary working memory used by a computer for currently running programs and active data. Its contents are normally lost when power is turned off.
+TCP is a transport protocol that provides a reliable, ordered byte stream between applications communicating over an IP network.
+The C++ standard library provides reusable facilities such as containers, algorithms, strings, input and output, concurrency utilities and memory management tools.
+The Moon's phases occur because we see different portions of its sunlit half as it orbits Earth. The phases are not caused by Earth's shadow except during a lunar eclipse.
+The Solar System has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+The internet is a global network of interconnected computer networks that exchange data and provide services such as the web and email.
+The seven SI base units are the metre, kilogram, second, ampere, kelvin, mole and candela.
+The water cycle describes the continuous movement of water through evaporation, condensation, precipitation, infiltration and flow across Earth's surface.
+Weather describes short-term atmospheric conditions at a place and time. Climate describes statistical patterns of weather over longer periods, commonly decades.

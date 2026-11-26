@@ -1,0 +1,13 @@
+#include "gguf.hpp"
+#include <algorithm>
+#include <iomanip>
+#include <iostream>
+#include <string>
+#include <vector>
+
+static std::string human(std::uint64_t n){const char*u[]={"B","KiB","MiB","GiB","TiB"};double x=double(n);int i=0;while(x>=1024&&i<4){x/=1024;++i;}char b[64];std::snprintf(b,sizeof b,"%.2f %s",x,u[i]);return b;}
+int main(int argc,char**argv){if(argc<2){std::cerr<<"NativeAI GGUF model inspector\nUsage: nativeai-gguf-info <model.gguf> [--tensor NAME] [--read FIRST COUNT]\nThis validates and memory-maps GGUF files; it does not yet execute full transformer inference.\n";return 2;}std::string path=argv[1],tensor;std::uint64_t first=0;std::size_t count=0;bool read=false;for(int i=2;i<argc;++i){std::string a=argv[i];if(a=="--tensor"&&i+1<argc)tensor=argv[++i];else if(a=="--read"&&i+2<argc){first=std::stoull(argv[++i]);count=std::stoull(argv[++i]);read=true;}else{std::cerr<<"Unknown or incomplete option: "<<a<<"\n";return 2;}}
+nai::GGUFFile f;std::string error;if(!f.open(path,error)){std::cerr<<"GGUF load failed: "<<error<<"\n";return 1;}const auto&s=f.stats();std::cout<<"NativeAI Large Model Loader\nFormat: GGUF v"<<s.version<<"\nName: "<<(s.name.empty()?"(unnamed)":s.name)<<"\nArchitecture: "<<s.architecture<<"\nFile type: "<<(s.file_type.empty()?"(not specified)":s.file_type)<<"\nFile size: "<<human(s.file_bytes)<<" ("<<s.file_bytes<<" bytes)\nMapped address space: "<<human(s.file_bytes)<<"\nTensor data offset: "<<s.data_offset<<"\nTensor count: "<<s.tensor_count<<"\nMetadata entries: "<<s.metadata_count<<"\nTensor payload: "<<human(s.tensor_bytes)<<"\nEstimated parameters (weight tensors): "<<s.parameter_count<<"\nAlignment: "<<s.alignment<<"\nShard: "<<(s.split_no+1)<<" / "<<s.split_count<<"\nPhysical RAM usage: demand-paged; actual resident pages depend on access.\n";
+if(!tensor.empty()){auto*t=f.find_tensor(tensor);if(!t){std::cerr<<"Tensor not found: "<<tensor<<"\n";return 1;}std::string type;f.tensor_type_name(t->type,type);std::cout<<"\nTensor: "<<t->name<<"\nType: "<<type<<" (GGML type "<<t->type<<")\nShape:";for(auto d:t->dimensions)std::cout<<" "<<d;std::cout<<"\nElements: "<<t->elements<<"\nBytes: "<<human(t->byte_size)<<"\nFile offset: "<<t->absolute_offset<<"\n";}
+if(read){if(tensor.empty()){std::cerr<<"--read requires --tensor NAME\n";return 2;}std::vector<float>v;if(!f.read_tensor_f32(tensor,first,count,v,error)){std::cerr<<"Tensor read failed: "<<error<<"\n";return 1;}std::cout<<"\nDecoded values ["<<first<<", "<<(first+count)<<"):";for(float x:v)std::cout<<" "<<std::setprecision(7)<<x;std::cout<<"\n";}
+std::cout<<"\nValidation: PASS\nInference: not available for GGUF in this release; the existing .nainet runtime remains a separate small-model engine.\n";return 0;}
