@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "linux-cpu-release",
+      "displayName": "NativeAI Linux CPU Release",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-cpu-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "NATIVEAI_USE_OPENMP": "ON",
+        "NATIVEAI_ENABLE_VULKAN": "OFF"
+      }
+    },
+    {
+      "name": "linux-vulkan-release",
+      "displayName": "NativeAI Linux Vulkan Release",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-vulkan-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "NATIVEAI_USE_OPENMP": "ON",
+        "NATIVEAI_ENABLE_VULKAN": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "linux-cpu-release", "configurePreset": "linux-cpu-release" },
+    { "name": "linux-vulkan-release", "configurePreset": "linux-vulkan-release" }
+  ],
+  "testPresets": [
+    { "name": "linux-cpu-release", "configurePreset": "linux-cpu-release", "output": { "outputOnFailure": true } },
+    { "name": "linux-vulkan-release", "configurePreset": "linux-vulkan-release", "output": { "outputOnFailure": true } }
+  ]
+}

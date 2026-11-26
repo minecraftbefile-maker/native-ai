@@ -1,0 +1,7 @@
+learning_rate,epochs,parameters,train_loss,validation_loss,wall_time_seconds,notes
+0.001,4,504480,1.71026,2.12824,21.71,NativeAI 3.1 reproducible sweep
+0.002,4,504480,1.79894,2.14061,,Wall time not captured for uninterrupted full run
+0.003,4,504480,1.86588,2.09291,21.58,Best held-out validation; identical checkpoint hash to bundled baseline
+0.005,4,504480,1.96403,2.13616,15.76,Independent prior run
+0.008,4,504480,2.14329,2.26690,16.54,Independent prior run
+0.003,8,504480,1.67960,2.16722,31.84,More epochs reduced train loss but worsened validation
