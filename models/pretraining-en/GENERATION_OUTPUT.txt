@@ -1,0 +1,8 @@
+Prompt:
+User: What is astronomy?
+Assistant:
+
+Actual output from nativeai-gpt-run (64 generated tokens):
+ sty il comiy g  comig in ney bky usigency and dyes of the ber dyes and dyease bes and gan and dyes and dyes and and nyes of
+
+This is incoherent and is recorded honestly. The checkpoint is an experimental genuine Transformer training result, not a useful assistant yet.

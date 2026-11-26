@@ -1,0 +1,9 @@
+Native BPE tokenizer trained: vocabulary=512 | merges=256
+NativeAI 3.2 preflight: parameters=672384 | stored_weights=2.56494 MiB (FP32) | parameter_shard=1/1 | estimated_training_peak=0.00821354 GiB (only this shard's gradients/optimizer state; full-model activations)
+NATIVEAI 3.1 TRAINING COMPLETE
+Architecture: decoder-only Transformer | multi-head causal attention | RMSNorm | SwiGLU | untied output projection
+Optimizer: Adafactor (factored row/column second moments) | learning-rate schedule: constant | weight format selected before initialization: FP32 | trainable tensor shard: 1/1 | gradients: FP32 | dataset tokenization: native byte-level BPE
+Parameters: 672384 | tokens_this_run: 23526 | optimizer_steps_this_run: 184 | total_epochs: 2
+Initial loss: 6.71227 | final loss: 4.18715 | mean step loss: 5.25683 | time: 10.0076 s | throughput: 2350.81 tokens/s
+Validation initial loss: 6.6951 | validation final loss: 5.14201 nats/token
+Estimated training peak: 0.00821354 GiB | checkpoint: models/pretraining-en/nativeai-en-qa-2L128-vocab512-2ep.naigpt
